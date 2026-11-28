@@ -1,1 +1,42 @@
-TEST
+<!doctype html>
+<html lang="uk" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <title>Світло є · Дніпро</title>
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="miniapp.css">
+  <script id="telegram-sdk" async src="https://telegram.org/js/telegram-web-app.js?62"></script>
+  <script defer src="demo-data.js"></script>
+  <script defer src="clock.js"></script>
+  <script defer src="miniapp.js"></script>
+</head>
+<body>
+  <div id="widget" class="app" data-bounds="29930280,29931720" data-clock="1795858200000">
+    <header class="masthead">
+      <div class="identity"><span class="brand-icon" id="brand-icon"></span><span>Світло є <small>Дніпро</small></span></div>
+      <span class="demo-badge">Демо</span>
+    </header>
+    <button type="button" class="screen-back" id="screen-back" hidden></button>
+    <main>
+      <header class="page-heading">
+        <h1 id="page-title" tabindex="-1">Ваші графіки</h1>
+        <p id="page-subtitle">План електропостачання за ГПВ</p>
+      </header>
+      <div id="day-picker" class="day-picker" role="group" aria-label="День графіка">
+        <button type="button" data-day="0" aria-pressed="true">Сьогодні</button>
+        <button type="button" data-day="1" aria-pressed="false">Завтра</button>
+      </div>
+      <div class="date-line" id="date-line">
+        <time id="selected-date"></time><span id="date-detail"></span>
+      </div>
+      <div id="screen-content"></div>
+      <noscript><p class="notice">Увімкніть JavaScript, щоб переглянути демографіки.</p></noscript>
+    </main>
+    <footer class="app-footer">
+      <span>Демонстраційні графіки</span><span id="demo-time"></span>
+    </footer>
+  </div>
+</body>
+</html>
